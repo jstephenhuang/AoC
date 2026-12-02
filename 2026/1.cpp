@@ -92,10 +92,10 @@ int main() {
  *
  * Changed the max heap from part 1 to a min heap. Everything else stayed the same.
  *
- *
- * Takeaway:
+ * Takeaways
  *
  * Not sure if I will ever memorize the syntax for getting lines from the input user.
  * Just write a working solution and optimize later.
+ * 
  * */
 
