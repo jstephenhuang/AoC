@@ -220,9 +220,22 @@ int main() {
  * But na, I had to think harder.
  *
  * Part 1
+ * I had to spend a little while thinking about this solution.
+ * Essentially the idea was removing the border by border until we are left with one square.
+ * Border cells only have a connection of 2 (corners) or 3 (side).
+ * This assumes that the square side length is odd.
  *
  * Part 2
+ * For this one, i first rebuilt the acutal grid of lights with an arbitrary corner as 0,0.
+ * Then after the grid was built, I would just need to know how to flip or rotate the grid and return the coordinate of the specific light.
+ * I hard a hard time however visualizing how to determine the right orientation for the grid.
+ * First I thought I could just find the difference between the corrdinate of my assumed grid and the given coordinate to find a transform.
+ * But in the end just ended up, rotating the coordinates of the interested points, computing the delta of one point and seeing if that delta matched the shift for the other points.
+ * If no, try a different orientation of the grid.
+ * If yes, we find the right rotation and the delta in which case we can find the correct coordinate for the light we want.
+ * So intuitively we first make sure the orientation is right by checking the 4 different rotations: 0, 90, 180, 270 and the 4 different flips: left and right vertically mirrored, and top and bottom horizontally mirrored
  *
+ * 
  * Takeaways
  * 
  * */
